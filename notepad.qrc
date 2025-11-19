@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/df386cdebf2e2a431456facf5b0b26ed.png</file>
+        <file>image/hang.svg</file>
+        <file>image/huan.svg</file>
+        <file>image/zi.svg</file>
+        <file>image/tool.svg</file>
+        <file>image/hao.svg</file>
+        <file>image/ziyan.svg</file>
+        <file>image/delete.svg</file>
+        <file>image/jishiben.svg</file>
+        <file>image/1.svg</file>
+        <file>image/copy.png</file>
+        <file>image/paste.svg</file>
+        <file>image/redo.svg</file>
+        <file>image/status.svg</file>
+        <file>image/undo.svg</file>
+        <file>image/cut.svg</file>
+        <file>image/new.svg</file>
+        <file>image/open.svg</file>
+        <file>image/saveas.svg</file>
+        <file>image/search.svg</file>
+    </qresource>
+</RCC>
